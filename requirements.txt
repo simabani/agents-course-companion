@@ -1,0 +1,6 @@
+smolagents>=1.26
+gradio>=6.0
+markdownify
+beautifulsoup4
+python-dotenv
+pyyaml

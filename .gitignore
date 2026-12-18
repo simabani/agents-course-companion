@@ -1,0 +1,13 @@
+# environments & caches
+.venv/
+__pycache__/
+*.pyc
+
+# secrets — never commit
+.env
+
+# personal study data (progress, notes)
+data/
+
+# course content snapshot — auto-cloned on first run by knowledge.py
+course-repo/
